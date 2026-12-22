@@ -46,7 +46,7 @@
 
 Every feature is free. Free casts last up to 10 minutes, then take a 3-minute break; stopping early keeps the time you didn't use.
 
-[**Subcast Pro**](https://getsubcast.com/#pricing) removes the limit: **$9.99 once**, no subscription, no account. Unlock it in the app from **⋯ › Subcast Pro**.
+[**Subcast Pro**](https://getsubcast.com/#pricing) removes the limit: **$14.99 once**, no subscription, no account. Unlock it in the app from **⋯ › Subcast Pro**.
 
 ## Privacy
 
